@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Summarize one projected seam from directed, visible scan-line candidates.
 CSV columns: row (integer ordinal), y (scan coordinate, strictly monotone),
 x (across the scan), left, right (piece IDs). Keep all candidates. For a known
