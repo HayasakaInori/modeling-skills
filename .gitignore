@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+*.blend
+*.blend[0-9]*
+*.fbx
+*.pmx
+*.obj
+*.glb
+*.gltf
+.env
+.env.*

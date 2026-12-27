@@ -1,0 +1,4 @@
+interface:
+  display_name: "雕刻发优化"
+  short_description: "在已有三维发型上修整头型、发流、发缝与发梢，固定脸部做多视角对照"
+  default_prompt: "请用 $optimize-sculpted-hair 检查并优化已有发型，保留脸和神态，给我同机位整体与斜角对照。"
